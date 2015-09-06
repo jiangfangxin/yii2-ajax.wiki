@@ -108,7 +108,7 @@ use smallbearsoft\ajax\Ajax;
 use yii\helpers\Url;
 
 Ajax::begin()?>
-	<a href="<?= Url::to(['site/response']) ?>" data-ajax="1" ajax-method="post" ajax-data="name=Tom&age=22">This is an 
+	<a href="<?= Url::to(['site/post']) ?>" data-ajax="1" ajax-method="post" ajax-data="name=Tom&age=22">This is an 
 	ajax link.</a>
 <?php Ajax::end();?>
 ```
@@ -141,6 +141,7 @@ Or set `ajax-dataType` for link and form one by one.
 <?php 
 
 use smallbearsoft\ajax\Ajax;
+use yii\helpers\Url;
 
 Ajax::begin()?>
 	<a href="<?= Url::to(['site/response']) ?>" data-ajax="1" ajax-dataType="json">Get json data.</a>
