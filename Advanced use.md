@@ -23,8 +23,7 @@ Ajax::begin([
 All memeber variables in Ajax class are config iteams of Ajax widget. Following is introduction of all memeber variables through which you can custom your Ajax widget.
 
 ### $options
-This is a array. The HTML attributes for the widget container tag.
-@see \yii\helpers\Html::renderTagAttributes() for details on how attributes are being rendered.
+This is a array. The HTML attributes for the widget container tag. See `\yii\helpers\Html::renderTagAttributes()` for details on how attributes are being rendered.
 
 ### $linkSelector
 This is a string. The jQuery selector of the links that should trigger ajax requests.
@@ -49,14 +48,14 @@ use yii\web\JsExpression;
 
 $this->registerJs("
     function myGetUrl(elem) {
-        ~~~
+        ...
     }
 ");
 
 Ajax::begin([
     'url' => new JsExpression('myGetUrl(this)');
 ]);
-~~~
+...
 Ajax::end();
 ```
 
@@ -119,7 +118,7 @@ Set `dataType` in `begin()` to make it global for links and forms enclosed conte
 use smallbearsoft\ajax\Ajax;
 
 Ajax::begin(['dataType' => 'json'])?>
-	~~~
+	...
 <?php Ajax::end();?>
 ```
 Or set `ajax-dataType` for every link and form.
