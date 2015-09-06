@@ -43,6 +43,8 @@ If both `href` and `action` are not set, the `ajaxHelper.getUrl(this)` method wi
 Besides, you can use your custom method to replace `ajaxHelper.getUrl(this)` method. You can define a method refer
 to `ajaxHelper.getUrl(this)` in ajaxHelper.js. For example:
 ```php
+<?
+
 use smallbearsoft\ajax\Ajax;
 use yii\web\JsExpression;
 
@@ -67,7 +69,9 @@ For form, the `ajaxHelper.getMethod(this)` method will return the `method` attri
 If both `ajax-method` and `method` are not set, the `ajaxHelper.getMethod(this)` method will return "GET" for link, "POST" for from.
 Besides, you can use your custom method to replace `ajaxHelper.getMethod(this)` method. You can define a method refer
 to `ajaxHelper.getMethod(this)` in ajaxHelper.js.
+
 Usage:
+
 ```php
 <?php 
 
@@ -88,7 +92,9 @@ value.
 For form, the `ajaxHelper.getData(this)` method will return a FormData object as jQuery Ajax data's value.
 If `ajax-data` is not set, the `ajaxHelper.getData(this)` method will return null.
 Besides, you can use your custom method to replace `ajaxHelper.getData(this)` method. You can define a method refer to `ajaxHelper.getData(this)` in ajaxHelper.js.
+
 Usage:
+
 ```php
 <?php 
 
@@ -110,7 +116,9 @@ If `ajax-dataType` is not set, the `ajaxHelper.getDataType(this)` method will re
 to infer the back data based on the MIME type of the response.
 Besides, you can use your custom method to replace `ajaxHelper.getDataType(this)` method. You can define a method refer
 to `ajaxHelper.getDataType(this)` in ajaxHelper.js.
+
 Usage:
+
 Set `dataType` in `begin()` to make it global for links and forms enclosed content of Ajax.
 ```php
 <?php 
@@ -121,7 +129,7 @@ Ajax::begin(['dataType' => 'json'])?>
 	...
 <?php Ajax::end();?>
 ```
-Or set `ajax-dataType` for every link and form.
+Or set `ajax-dataType` for link and form one by one.
 ```php
 <?php 
 
